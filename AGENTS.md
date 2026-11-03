@@ -7,6 +7,8 @@ Static portfolio for Yashraj Singh Boparai. Pure HTML/CSS/JS deployed to GitHub 
 - **Live URLs**:
   - Primary Custom Domain: [`https://ysb.is-a.dev/`](https://ysb.is-a.dev/)
   - Default GitHub Pages: [`https://yashrajsingh2001.github.io/`](https://yashrajsingh2001.github.io/)
+  - `yashraj.is-a.bot`: registered, NOT live (Pages allows one custom domain). See `handoff/domain-registrations.md`.
+- **Deploy trigger**: `.github/workflows/deploy.yml` runs only on changes to `src/**` or the workflow itself. Docs/config/handoff edits skip the build. Keep it that way.
 - **Custom Domain (`src/CNAME`)**: Contains `ysb.is-a.dev`. Do not delete or rename.
 - **Source root**: All web pages, styles, scripts, and media must stay inside `src/`.
 - **Favicon & Assets**: Pure static HTML multi-page site. Always include explicit `<link rel="icon" type="image/svg+xml" href=".../assets/favicon.svg" />` in every single HTML file's `<head>`.

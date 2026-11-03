@@ -4,6 +4,10 @@ Personal portfolio website showcasing software development projects, AI develope
 
 🌐 **Live Website**: [https://ysb.is-a.dev/](https://ysb.is-a.dev/) (also accessible at [https://yashrajsingh2001.github.io/](https://yashrajsingh2001.github.io/))
 
+> **Note**: `yashraj.is-a.bot` is also registered to me (pointing to `yashrajsingh2001.github.io`) but is not live yet — GitHub Pages supports only one custom domain per site.
+
+⚙️ **Deploys**: The GitHub Pages workflow runs only when `src/**` or `.github/workflows/deploy.yml` changes. Docs, config, and handoff updates do not trigger a build.
+
 ---
 
 ## 🚀 Overview
