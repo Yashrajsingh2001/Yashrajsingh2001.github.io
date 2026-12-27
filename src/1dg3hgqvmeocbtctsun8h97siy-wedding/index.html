@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Yashraj &amp; Vaishnavi | Wedding Invitation</title>
+    <meta
+      name="description"
+      content="You are warmly invited to celebrate the wedding of Yashraj and Vaishnavi."
+    />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="theme-color" content="#F8F4E8" />
+    <meta
+      property="og:title"
+      content="Yashraj &amp; Vaishnavi | Wedding Invitation"
+    />
+    <meta
+      property="og:description"
+      content="With the blessings of our families, we joyfully invite you to celebrate the beginning of our forever."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="wedding.css" />
+  </head>
+  <body class="is-locked">
+    <a class="skip-link" href="#main">Skip to invitation</a>
+
+    <!-- SECTION 1: OPENING -->
+    <section id="opening" class="opening" aria-label="Opening">
+      <div class="opening__garland" data-art="garland"></div>
+      <div
+        class="opening__floral opening__floral--tl"
+        data-art="bouquet"
+        data-seed="3"
+      ></div>
+      <div
+        class="opening__floral opening__floral--br"
+        data-art="bouquet"
+        data-seed="8"
+      ></div>
+      <div class="opening__content">
+        <div class="opening__ganesha" data-art="ganesha"></div>
+        <p class="opening__blessing">With the blessings of Lord Ganesha</p>
+        <p class="opening__tagline">Two hearts, one beautiful journey.</p>
+        <button class="btn btn--gold" id="openInvitation" type="button">
+          Open the Invitation
+        </button>
+        <p class="opening__hint">Tap to begin</p>
+      </div>
+    </section>
+
+    <header class="nav" id="nav">
+      <a
+        class="nav__brand"
+        href="#couple"
+        aria-label="Yashraj and Vaishnavi, home"
+        ><span data-bind="groom.initial">Y</span><i>&amp;</i
+        ><span data-bind="bride.initial">V</span></a
+      >
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        aria-label="Menu"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Sections">
+        <a href="#couple">Couple</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#invitation">Invitation</a>
+        <a href="#celebrations">Celebrations</a>
+        <a href="#countdown">Countdown</a>
+        <a href="#wishes">Wishes</a>
+        <a href="#photos">Photos</a>
+        <a href="#venue">Venue</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- SECTION 2: COUPLE -->
+      <section id="couple" class="section couple reveal">
+        <div class="floral floral--tl" data-art="bouquet" data-seed="21"></div>
+        <div
+          class="floral floral--br floral--sm"
+          data-art="bouquet"
+          data-seed="22"
+        ></div>
+        <div class="container container--narrow center">
+          <p class="eyebrow">The Couple</p>
+          <div
+            class="monogram monogram--lg"
+            data-art="monogram"
+            data-reveal-mono
+          ></div>
+          <h1 class="names">
+            <span data-bind="groom.full">Yashraj Singh Boparai</span>
+            <em class="names__and">and</em>
+            <span data-bind="bride.full">Vaishnavi Lal</span>
+          </h1>
+          <div class="divider" data-art="divider"></div>
+          <p class="lede">
+            Two souls, one journey, and a lifetime of beautiful memories.
+          </p>
+          <p class="body">
+            Two families, two hearts and a promise made in the presence of those
+            we love most. We have waited for this chapter, and we cannot imagine
+            beginning it without you.
+          </p>
+          <a class="scroll-cue" href="#gallery" aria-label="Scroll to gallery"
+            ><span></span
+          ></a>
+        </div>
+      </section>
+
+      <!-- SECTION 3: PRE-WEDDING -->
+      <section id="gallery" class="section gallery reveal">
+        <div class="container center">
+          <p class="eyebrow">Our Story</p>
+          <h2 class="h2">Before the Big Day</h2>
+          <p class="lede lede--sm">
+            Some beautiful moments from our journey together.
+          </p>
+        </div>
+        <div class="container gallery__wrap">
+          <div
+            class="album"
+            id="album"
+            aria-roledescription="carousel"
+            aria-label="Pre-wedding photographs"
+          >
+            <div class="album__stage">
+              <div
+                class="album__frame"
+                id="albumFrame"
+                aria-live="polite"
+              ></div>
+              <button
+                class="album__btn album__btn--prev"
+                id="albumPrev"
+                type="button"
+                aria-label="Previous photograph"
+              >
+                &#8249;
+              </button>
+              <button
+                class="album__btn album__btn--next"
+                id="albumNext"
+                type="button"
+                aria-label="Next photograph"
+              >
+                &#8250;
+              </button>
+              <div
+                class="album__flower"
+                data-art="bouquet"
+                data-seed="31"
+              ></div>
+            </div>
+            <p class="album__caption">
+              <span id="albumCaption"></span>
+              <span class="album__count" id="albumCount"></span>
+            </p>
+            <div
+              class="album__thumbs"
+              id="albumThumbs"
+              role="tablist"
+              aria-label="Choose photograph"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: MAIN INVITATION -->
+      <section id="invitation" class="section invitation reveal">
+        <div class="container container--card">
+          <article class="card" aria-label="Wedding invitation">
+            <div
+              class="card__floral card__floral--tl"
+              data-art="bouquet"
+              data-seed="41"
+            ></div>
+            <div
+              class="card__floral card__floral--br"
+              data-art="bouquet"
+              data-seed="47"
+            ></div>
+            <div class="card__body center">
+              <div class="bar" data-art="bar"></div>
+              <div class="monogram monogram--md" data-art="monogram"></div>
+              <div class="bar" data-art="bar"></div>
+              <p class="label label--lg">Wedding Invitation</p>
+              <h2 class="card__names">
+                <span data-bind="groom.full">Yashraj Singh Boparai</span>
+                <em class="card__and">AND</em>
+                <span data-bind="bride.full">Vaishnavi Lal</span>
+              </h2>
+              <p class="card__text">
+                With the blessings of our families, we joyfully invite you to
+                celebrate the beginning of our forever.
+              </p>
+              <div class="divider" data-art="divider"></div>
+              <p class="card__date" data-bind="date.long">20 October 2027</p>
+              <p class="label" data-bind="date.dayTime">
+                Wednesday &middot; 10:00 AM
+              </p>
+              <div class="divider" data-art="divider"></div>
+              <p class="card__venue" data-bind="venue.name">
+                Gurudwara, to be announced
+              </p>
+              <p class="label" data-bind="venue.cityState">
+                Ahmedabad, Gujarat
+              </p>
+              <p class="card__tentative" id="tentativeNote" hidden>
+                Date, time and venue to be confirmed. Formal details to follow.
+              </p>
+              <div class="card__actions">
+                <a class="btn btn--gold" href="#celebrations" id="openDetails"
+                  >Open Wedding Details</a
+                >
+                <a
+                  class="btn btn--ghost"
+                  id="addCalendar"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  >Add to Google Calendar</a
+                >
+              </div>
+              <p class="label label--sm card__families">
+                <span data-bind="families.groom"></span> &amp;
+                <span data-bind="families.bride"></span>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 5: CELEBRATIONS -->
+      <section id="celebrations" class="section celebrations reveal">
+        <div
+          class="floral floral--tl floral--sm"
+          data-art="bouquet"
+          data-seed="51"
+        ></div>
+        <div class="container center">
+          <p class="eyebrow">The Festivities</p>
+          <h2 class="h2">Wedding Celebrations</h2>
+          <p class="lede lede--sm">
+            A beautiful beginning deserves beautiful celebrations.
+          </p>
+          <div
+            class="tabs"
+            id="eventTabs"
+            role="tablist"
+            aria-label="Wedding events"
+          ></div>
+          <div class="panels" id="eventPanels"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: COUNTDOWN -->
+      <section id="countdown" class="section countdown reveal">
+        <div class="container center">
+          <div class="bar" data-art="bar"></div>
+          <h2 class="h2">The Countdown to Forever</h2>
+          <div
+            class="countdown__grid"
+            id="countdownGrid"
+            role="timer"
+            aria-live="off"
+          >
+            <div class="cd">
+              <span class="cd__num" data-unit="days">00</span
+              ><span class="label">Days</span>
+            </div>
+            <div class="cd">
+              <span class="cd__num" data-unit="hours">00</span
+              ><span class="label">Hours</span>
+            </div>
+            <div class="cd">
+              <span class="cd__num" data-unit="minutes">00</span
+              ><span class="label">Minutes</span>
+            </div>
+            <div class="cd">
+              <span class="cd__num" data-unit="seconds">00</span
+              ><span class="label">Seconds</span>
+            </div>
+          </div>
+          <p class="countdown__over lede" id="countdownOver" hidden>
+            Thank you for celebrating with us. Our hearts are full.
+          </p>
+          <p class="label label--sm" data-bind="date.zoneLine"></p>
+        </div>
+      </section>
+
+      <!-- SECTION 7: GUEST WISHES -->
+      <section id="wishes" class="section wishes reveal">
+        <div
+          class="floral floral--br floral--sm"
+          data-art="bouquet"
+          data-seed="61"
+        ></div>
+        <div class="container container--form center">
+          <p class="eyebrow">Guestbook</p>
+          <h2 class="h2">
+            For <span data-bind="groom.first">Yashraj</span> &amp;
+            <span data-bind="bride.first">Vaishnavi</span>
+          </h2>
+          <p class="lede lede--sm">Send Your Wishes</p>
+          <form class="form" id="wishForm" novalidate>
+            <div class="field">
+              <label for="wishName">Your name</label>
+              <input
+                id="wishName"
+                name="name"
+                type="text"
+                autocomplete="name"
+                maxlength="80"
+                required
+              />
+              <small class="field__error" id="wishNameErr" role="alert"></small>
+            </div>
+            <div class="field">
+              <label for="wishMessage">Your message</label>
+              <textarea
+                id="wishMessage"
+                name="message"
+                rows="5"
+                maxlength="600"
+                placeholder="Write a little message for the couple..."
+                required
+              ></textarea>
+              <small class="field__error" id="wishMsgErr" role="alert"></small>
+            </div>
+            <input
+              type="text"
+              name="botcheck"
+              tabindex="-1"
+              autocomplete="off"
+              class="hp"
+              aria-hidden="true"
+            />
+            <button class="btn btn--gold" id="wishSubmit" type="submit">
+              Send Wishes
+            </button>
+            <p
+              class="status"
+              id="wishStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- SECTION 8: PHOTOS -->
+      <section id="photos" class="section photos reveal">
+        <div class="container center">
+          <p class="eyebrow">Wedding Album</p>
+          <h2 class="h2">Share Your Photos</h2>
+          <p class="lede lede--sm">
+            Captured a lovely moment of the couple? Add it to our wedding album.
+          </p>
+          <form class="upload" id="uploadForm" novalidate>
+            <label class="drop" id="drop" for="photoInput">
+              <input
+                id="photoInput"
+                type="file"
+                accept="image/jpeg,image/png,image/webp"
+                multiple
+              />
+              <span class="drop__icon" aria-hidden="true">&#10048;</span>
+              <span class="drop__title">Choose photographs</span>
+              <span class="drop__hint" id="dropHint">JPG, PNG or WebP</span>
+            </label>
+            <div class="previews" id="previews"></div>
+            <button class="btn btn--gold" id="uploadBtn" type="submit" disabled>
+              Upload Photos
+            </button>
+            <p
+              class="status"
+              id="uploadStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+          <div class="grid" id="albumGrid" aria-label="Guest photographs"></div>
+          <p class="status" id="albumStatus"></p>
+        </div>
+      </section>
+
+      <!-- SECTION 9: VENUE -->
+      <section id="venue" class="section venue reveal">
+        <div
+          class="floral floral--tl floral--sm"
+          data-art="bouquet"
+          data-seed="71"
+        ></div>
+        <div class="container venue__grid">
+          <div class="venue__art" id="venueArt">
+            <div data-art="palace"></div>
+          </div>
+          <div class="venue__info">
+            <p class="eyebrow">Where we celebrate</p>
+            <h2 class="h2">The Venue</h2>
+            <div class="divider divider--left" data-art="divider"></div>
+            <p class="venue__name" data-bind="venue.name">
+              Gurudwara, to be announced
+            </p>
+            <address class="venue__address">
+              <span data-bind="venue.address"
+                >Venue address to be announced</span
+              ><br />
+              <span data-bind="venue.cityState">Ahmedabad, Gujarat</span>,
+              <span data-bind="venue.country">India</span>
+            </address>
+            <p class="label">
+              <span data-bind="date.long">20 October 2027</span> &middot;
+              <span data-bind="date.dayTime">Wednesday &middot; 10:00 AM</span>
+            </p>
+            <a
+              class="btn btn--gold"
+              id="directions"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              >Get Directions</a
+            >
+            <div class="map" id="mapWrap">
+              <iframe
+                id="mapFrame"
+                title="Venue location on Google Maps"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: FINAL -->
+      <section id="finale" class="section finale reveal">
+        <div class="floral floral--tl" data-art="bouquet" data-seed="81"></div>
+        <div class="floral floral--br" data-art="bouquet" data-seed="82"></div>
+        <div class="container container--narrow center">
+          <figure class="finale__photo" id="finalePhoto"></figure>
+          <h2 class="h2 h2--script">We cannot wait to celebrate with you.</h2>
+          <p class="lede lede--sm">With love and gratitude,</p>
+          <p class="finale__names">
+            <span data-bind="groom.first">Yashraj</span> &amp;
+            <span data-bind="bride.first">Vaishnavi</span>
+          </p>
+          <div class="monogram monogram--md" data-art="monogram"></div>
+          <div class="finale__actions">
+            <button class="btn btn--ghost" id="shareBtn" type="button">
+              Share Invitation
+            </button>
+            <button class="btn btn--ghost" id="copyBtn" type="button">
+              Copy Invitation Link
+            </button>
+          </div>
+          <p
+            class="status"
+            id="shareStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
+          <p
+            class="label label--sm finale__contact"
+            id="contactLine"
+            hidden
+          ></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="bar" data-art="bar"></div>
+      <p class="label label--sm">Made with love</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/art.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
